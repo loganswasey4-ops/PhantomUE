@@ -1,3 +1,9 @@
+# PhantomUE
+
+**PhantomUE** is an independently maintained, modified fork of **Unreal Engine 5.9** built specifically for virtual reality experiences and physics-based sandboxes. It is the custom engine powering **Project: OMEGA**
+
+> **Disclaimer:** This is not an official Epic Games release. All engine code remains licensed under the [Unreal Engine EULA](https://www.unrealengine.com/en-US/eula/publishing). Do not apply additional license restrictions to the Unreal Engine source code in this repository.
+
 Unreal Engine
 =============
 
